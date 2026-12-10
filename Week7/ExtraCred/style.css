@@ -1,0 +1,111 @@
+/*LEARNED FROM: https: //codepen.io/P1N2O/pen/pyBNzX */
+
+* {
+    font-family: monospace;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-size: 400% 400%;
+    background-color: #845EC2;
+    background-image: linear-gradient(to right top, #835cc1, #de6ca5, #ff978e, #ffcd97, #faffc7);
+    animation: gradient-shift 15s ease infinite;
+}
+
+
+@keyframes gradient-shift {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+/* CREATE A GLASS EFFECT. Learned from https://css.glass */
+
+.content {
+  width: 75vw;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.input {
+  width: 100%;
+  margin-bottom: 24px;
+  display: grid;
+  grid-template-columns: 80% 20%;
+}
+
+input {
+  padding: 12px;
+  background-color: transparent;
+  margin-right: 12px;
+  font-size: 25px;
+  border-radius: 3px;
+  border: 0.5px solid white;
+}
+
+.input > button {
+  background-color: rgba(255, 255, 255, 0.3);
+  backdrop-filter: blur(6px);
+  padding: 12px;
+  border-radius: 6px;
+  box-shadow: 0 4px 8px 0 rgba(255, 76, 219, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  font-size: 16px;
+  transition: background-color 0.3s ease; /* Sped up from 2s for snappier hover feedback */
+  cursor: pointer;
+}
+
+.input > button:hover {
+  background-color: white;
+}
+
+.card {
+  background-color: rgba(255, 255, 255, 0.4);
+  backdrop-filter: blur(6px);
+  padding: 16px;
+  border-radius: 6px;
+  box-shadow: 0 4px 8px 0 rgba(255, 76, 219, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+  border: 1px solid rgba(255, 255, 255, 0.6);
+}
+
+#highlow {
+  display: grid;
+  width: 100%;
+  grid-template-columns: repeat(7, minmax(110px, 1fr));
+  gap: 12px;
+  padding-bottom: 8px;
+}
+
+#highlow > div {
+  
+  background-color: rgba(135, 206, 250, 0.45);
+  backdrop-filter: blur(6px);
+  border-radius: 6px;
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  padding: 12px 8px;
+  text-align: center;
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+#highlow > div h5 {
+  margin: 0 0 8px 0;
+  font-size: 15px;
+}
+
+#highlow > div span {
+  font-size: 40px;
+  display: block;
+  margin-bottom: 12px;
+}
